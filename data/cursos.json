@@ -1,0 +1,31 @@
+[
+  {
+    "titulo": "Diplomado en Dota 2",
+    "institucion": "Gaming Academy",
+    "horas": "120 horas",
+    "fecha": "2025",
+    "descripcion": "Especialización estratégica avanzada para gaming competitivo.",
+    "tecnologias": [
+      "Steam",
+      "Discord",
+      "Estrategia"
+    ],
+    "imagen": "img/diploma/diploma_dota2.png",
+    "pdf": "docs/diploma_dota2.pdf"
+  },
+
+  {
+    "titulo": "Docker Master",
+    "institucion": "DevOps Institute",
+    "horas": "80 horas",
+    "fecha": "2024",
+    "descripcion": "Containers y microservicios modernos.",
+    "tecnologias": [
+      "Docker",
+      "Linux",
+      "Kubernetes"
+    ],
+    "imagen": "img/diploma/diploma_docker.png",
+    "pdf": "docs/diploma_docker"
+  }
+]
